@@ -22,7 +22,7 @@ const Topsellers = () => {
 
   return (
     <div>
-      <h2 className="text-xl font-bold mb-4">Top Sellers</h2>
+      <h2 className="text-xl font-bold mb-4">BOOKS</h2>
 
       {/* Dropdown */}
       <select
